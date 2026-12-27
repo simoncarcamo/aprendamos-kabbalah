@@ -5,8 +5,8 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--lapis);color:var(--ink);font:400 19px/1.55 Calibri,Carlito,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3,h4{font-family:Calibri,Carlito,"Segoe UI",sans-serif;font-weight:700;line-height:1.1;text-wrap:balance;margin:0}
+body{margin:0;background:var(--lapis);color:var(--ink);font:400 18px/1.6 "Frank Ruhl Libre",Georgia,serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Bellefair,"Frank Ruhl Libre",Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
 a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--verm);outline-offset:3px}#app:focus{outline:0}
 /* El hebreo conserva su letra tradicional */
@@ -14,7 +14,7 @@ bdi,.gate .he,[lang=he]{font-family:"Frank Ruhl Libre",serif}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 #top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 max(4vw,16px);background:var(--deep);color:var(--pale);border-bottom:2px solid var(--gold)}
 #top a{text-decoration:none;min-height:52px;display:flex;align-items:center}
-.brand{font:700 21px/1.1 Calibri,Carlito,"Segoe UI",sans-serif}.prog{font-size:16px;white-space:nowrap}
+.brand{font:400 21px/1.1 Bellefair,serif}.prog{font-size:16px;white-space:nowrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 26px;background:var(--gold);color:#18214a;border:0;border-radius:4px;font-weight:700;font-size:18px;text-decoration:none;text-align:center}
 .btn:hover{background:var(--pale)}.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
@@ -75,23 +75,23 @@ bdi,.gate .he,[lang=he]{font-family:"Frank Ruhl Libre",serif}
 .txt h3{font-size:26px;margin:32px 0 8px}.txt>section>h4{font-size:23px;margin:24px 0 4px}
 .txt p{margin:0 0 16px}.txt li{margin:0 0 8px;padding-left:4px}.txt ul,.txt ol{padding-left:26px;margin:0 0 20px}
 .txt li::marker{color:var(--verm);font-weight:700}
-.txt .big{font:700 27px/1.25 Calibri,Carlito,"Segoe UI",sans-serif;color:var(--head);margin:24px 0;text-wrap:balance}
+.txt .big{font:400 27px/1.25 Bellefair,serif;color:var(--head);margin:24px 0;text-wrap:balance}
 .txt .note{background:light-dark(#fdeec1,#25398a);padding:16px 18px;border-radius:4px;margin:22px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:20px 0 26px}.cards.one{grid-template-columns:minmax(0,1fr)}
 .cards.mini{grid-template-columns:repeat(auto-fill,minmax(84px,1fr))}.mini .card{text-align:center;padding:10px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px 18px}
 .card h4{font-size:24px}.card p{margin:6px 0 0;font-size:17px;line-height:1.5}.card .s{color:var(--soft)}
 .gl{display:block;font-size:42px;line-height:1.15;color:var(--verm);font-weight:500;margin-bottom:4px}.gl svg{width:44px;fill:none;stroke:currentColor;stroke-width:3;stroke-linejoin:round;display:block}
-.worlds{margin:20px 0}.worlds div{padding:16px 20px;color:#fff;margin:auto;text-align:center;line-height:1.35}.worlds b{display:block;font:700 26px/1.1 Calibri,Carlito,"Segoe UI",sans-serif}
+.worlds{margin:20px 0}.worlds div{padding:16px 20px;color:#fff;margin:auto;text-align:center;line-height:1.35}.worlds b{display:block;font:400 26px/1.1 Bellefair,serif}
 .worlds div:nth-child(1){background:#f2c95c;color:#18214a;width:64%}.worlds div:nth-child(2){background:#3f6cd6;color:#fff;width:76%}.worlds div:nth-child(3){background:#1c3f97;width:88%}.worlds div:nth-child(4){background:#b8321d}
-.sum{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;text-align:center;font-size:15px;line-height:1.3;margin:22px 0}.sum b{display:block;font:700 clamp(44px,10vw,64px)/1 Calibri,Carlito,"Segoe UI",sans-serif;color:var(--verm)}.sum i{font:700 34px/1.6 Calibri,Carlito,"Segoe UI",sans-serif}
+.sum{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;text-align:center;font-size:15px;line-height:1.3;margin:22px 0}.sum b{display:block;font:400 clamp(44px,10vw,64px)/1 Bellefair,serif;color:var(--verm)}.sum i{font:400 34px/1.6 Bellefair,serif}
 .gem,.name,.ficha{background:var(--deep);color:#fff;border-radius:4px;padding:18px 20px;margin:16px 0 22px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px}.gem .gl,.name .gl,.ficha .gl{color:var(--gold);margin:0}.gem strong{font-size:20px;color:var(--pale)}
 .name{flex-direction:column;padding:28px}.name .gl{font-size:76px;line-height:1}.ficha{display:block}.ficha p{margin:6px 0}
 .scroll{overflow-x:auto;margin:18px 0 26px}table{border-collapse:collapse;width:100%;font-size:17px;line-height:1.4}th{text-align:start;font-weight:700;color:var(--head);border-bottom:2px solid var(--gold)}td{border-bottom:1px solid var(--line)}th,td{padding:10px 12px 10px 0;vertical-align:top}td:first-child{font-weight:500}
 @media(max-width:560px){.stack:has(th:nth-child(3)) thead{display:none}.stack:has(th:nth-child(3)) tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack:has(th:nth-child(3)) td{border:0;padding:2px 0;display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:8px}.stack:has(th:nth-child(3)) td::before{content:attr(data-l);color:var(--soft);font-weight:400;font-size:15px}}
 .end{background:var(--lapis);color:#fff;border-radius:4px;padding:28px 24px;margin-top:48px}.end h2{color:var(--pale);margin:0!important}.end p{margin:10px 0 0}
 /* gematría */
-.gx{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px}.gx .w{min-height:70px;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:2px solid var(--gold);margin-bottom:12px}.gx .w bdi{font-size:44px;line-height:1.2;overflow-wrap:anywhere}.gx output{font:700 44px/1 Calibri,Carlito,"Segoe UI",sans-serif;color:var(--verm)}.gx .su{min-height:28px;font-size:16px;color:var(--soft);margin:0 0 8px}
+.gx{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px}.gx .w{min-height:70px;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:2px solid var(--gold);margin-bottom:12px}.gx .w bdi{font-size:44px;line-height:1.2;overflow-wrap:anywhere}.gx output{font:400 44px/1 Bellefair,serif;color:var(--verm)}.gx .su{min-height:28px;font-size:16px;color:var(--soft);margin:0 0 8px}
 .keys{direction:rtl;display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:6px}.keys button{min-height:58px;border:1px solid var(--line);background:none;border-radius:4px;font-size:25px;line-height:1.05;padding:4px}.keys small{display:block;font-size:13px;color:var(--soft)}.keys button:hover{border-color:var(--verm)}
 /* quiz */
 .quiz{min-height:calc(100vh - 54px);background:var(--lapis);color:#fff;padding:16px max(4vw,16px) 56px}.qz{max-width:680px;margin:auto}
