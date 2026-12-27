@@ -103,3 +103,7 @@ bdi,.gate .he,[lang=he]{font-family:"Frank Ruhl Libre",serif}
 .fb{margin:18px 0 0}.fb p{margin:0 0 16px}.fb b{color:var(--head)}
 .res{text-align:center}.res .sef{width:min(60vw,240px);margin:auto;display:block}.res h1{color:var(--pale);font-size:clamp(34px,6vw,50px)}.res>p{margin:12px auto 0;max-width:30em}.res .acts{justify-content:center}
 .rev{background:var(--bg);color:var(--ink);text-align:start;border-radius:4px;padding:22px 24px;margin-top:30px}.rev h2{font-size:26px;color:var(--head)}.rev p{margin:14px 0 0;line-height:1.45}
+/* Descripción de portada y botones: Inter, más sobria */
+.btn,.intro p{font-family:Inter,"Segoe UI",system-ui,sans-serif}
+.btn{font-weight:600;font-size:16px;letter-spacing:-.005em}
+.intro p{font-size:16px;line-height:1.6;letter-spacing:-.005em;color:#e6ebfb;text-wrap:pretty}
